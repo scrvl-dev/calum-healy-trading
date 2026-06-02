@@ -79,8 +79,12 @@ markdown_extensions:
 plugins:
   - search
 
+extra_css:
+  - assets/stylesheets/dashboard.css
+
 nav:
   - Home: index.md
+  - Live Dashboard: dashboard.md
   - ENR1N — Siemens Energy:
       - Overview: ENR1N/index.md
       - 1. Deep Dive: ENR1N/01_deep_dive.md

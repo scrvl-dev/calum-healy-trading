@@ -7,6 +7,10 @@ hide:
 
 Stock research reports built from a three-prompt template: **Deep Dive → Peer Comparison → Bear Case**.
 
+[:material-monitor-dashboard: **Open the Live Dashboard →**](dashboard.md){ .md-button .md-button--primary }
+
+Real-time charts and a thesis monitor for every ticker covered. Quotes via TradingView.
+
 !!! warning "Not investment advice"
     Everything on this site is research notes. All figures were sourced from public filings, earnings releases, and aggregators (Yahoo Finance, SEC EDGAR, Macrotrends, Stockanalysis.com, Bloomberg, Reuters, company IR sites) as of late-May 2026 and may be stale by the time you read them. Verify before trading.
 
