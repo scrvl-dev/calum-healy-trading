@@ -1,0 +1,159 @@
+/* Dashboard-specific styles ------------------------------------------------ */
+
+/* Widen the content area when the dashboard page hides navigation/toc */
+.md-grid {
+  max-width: 1440px;
+}
+
+/* Status dots (used in thesis trigger tables) */
+.status-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+  box-shadow: 0 0 6px currentColor;
+}
+.status-dot.green    { background: #22c55e; color: #22c55e; }
+.status-dot.yellow   { background: #eab308; color: #eab308; }
+.status-dot.red      { background: #ef4444; color: #ef4444; }
+.status-dot.neutral  { background: #94a3b8; color: #94a3b8; }
+
+/* Pulsing dot for "live" indicator */
+.live-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef4444;
+  margin-right: 6px;
+  vertical-align: middle;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.5; transform: scale(0.85); }
+}
+
+/* Dashboard card grid */
+.dash-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0 2rem 0;
+}
+@media (max-width: 900px) {
+  .dash-grid { grid-template-columns: 1fr; }
+}
+
+.dash-card {
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+.dash-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Section divider headers */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px solid var(--md-primary-fg-color);
+  padding-top: 1.25rem;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+.section-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.section-header .badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Compact thesis trigger table */
+.thesis-table table {
+  width: 100%;
+  font-size: 0.85rem;
+}
+.thesis-table th {
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid var(--md-default-fg-color--lightest);
+}
+
+/* Zone callout strips */
+.zones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+@media (max-width: 700px) {
+  .zones { grid-template-columns: 1fr; }
+}
+.zone {
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.85rem;
+  border-left: 3px solid;
+}
+.zone .zone-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+  margin-bottom: 0.2rem;
+}
+.zone .zone-price {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.zone.long  { border-color: #22c55e; background: rgba(34,197,94,0.08); }
+.zone.fair  { border-color: #eab308; background: rgba(234,179,8,0.08); }
+.zone.trim  { border-color: #ef4444; background: rgba(239,68,68,0.08); }
+
+/* TradingView widget container — give widgets breathing room */
+.tradingview-widget-container {
+  margin: 0;
+}
+.tradingview-widget-copyright {
+  font-size: 0.7rem;
+  opacity: 0.5;
+  text-align: right;
+  margin-top: 0.25rem;
+}
+.tradingview-widget-copyright a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Disclaimer footer */
+.dash-disclaimer {
+  margin-top: 3rem;
+  padding: 1rem 1.25rem;
+  font-size: 0.8rem;
+  border-left: 3px solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+
+/* Hide TOC on dashboard page even on wide screens */
+.dashboard-page .md-sidebar--secondary { display: none !important; }

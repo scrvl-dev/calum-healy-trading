@@ -1,0 +1,107 @@
+site_name: Calum Healy Trading Research
+site_description: Stock research reports — Deep Dive, Peer Comparison, and Bear Case for individual tickers.
+site_author: Calum Healy
+site_url: https://scrvl-dev.github.io/calum-healy-trading/
+
+repo_url: https://github.com/scrvl-dev/calum-healy-trading
+repo_name: scrvl-dev/calum-healy-trading
+edit_uri: edit/main/research/
+
+docs_dir: research
+site_dir: site
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+    - search.share
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to system preference
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.smartsymbols
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.mark
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search
+
+extra_css:
+  - assets/stylesheets/dashboard.css
+
+nav:
+  - Home: index.md
+  - Live Dashboard: dashboard.md
+  - ENR1N — Siemens Energy:
+      - Overview: ENR1N/index.md
+      - 1. Deep Dive: ENR1N/01_deep_dive.md
+      - 2. Peer Comparison: ENR1N/02_peer_comparison.md
+      - 3. Bear Case: ENR1N/03_bear_case.md
+  - QTUM — Defiance Quantum ETF:
+      - Overview: QTUM/index.md
+      - 1. Deep Dive: QTUM/01_deep_dive.md
+      - 2. Peer Comparison: QTUM/02_peer_comparison.md
+      - 3. Bear Case: QTUM/03_bear_case.md
+  - About the template: about.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/scrvl-dev/calum-healy-trading
+  generator: false
+
+copyright: >
+  Research notes — <strong>not investment advice</strong>. Verify all figures before acting.
